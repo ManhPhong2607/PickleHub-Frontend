@@ -18,7 +18,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL('http://localhost:3000'),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'),
   title: 'PickleHub — Nền Tảng Dụng Cụ Pickleball Chuyên Nghiệp Hàng Đầu Việt Nam',
   description: 'Chuyên cung cấp vợt pickleball sợi Carbon Toray T700, bóng thi đấu USAPA, túi thể thao chống nước và phụ kiện cao cấp chính hãng.',
   keywords: ['pickleball', 'vợt pickleball', 'carbon T700', 'bóng pickleball', 'selkirk', 'vulcan aura', 'picklehub', 'pwa'],
