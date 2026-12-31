@@ -22,7 +22,6 @@ interface AuthState {
   updateUser: (fields: Partial<UserProfile>) => void;
   logout: () => void;
 }
-
 export const useAuthStore = create<AuthState>()(
   persist(
     (set, get) => ({
